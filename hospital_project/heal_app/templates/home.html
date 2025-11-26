@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Медицинская информационная система</h1>
+<p>Добро пожаловать в систему управления медицинскими данными.</p>
+
+<div class="home-links">
+    <a href="{% url 'patient_list' %}" class="home-link">Пациенты</a>
+    <a href="{% url 'doctor_list' %}" class="home-link">Врачи</a>
+    <a href="{% url 'treatment_list' %}" class="home-link">Лечение</a>
+</div>
+{% endblock %}

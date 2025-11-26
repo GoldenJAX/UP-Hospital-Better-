@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Список врачей</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Имя</th>
+            <th>Специализация</th>
+            <th>Стаж (лет)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for doctor in doctors %}
+        <tr>
+            <td>{{ doctor.name }}</td>
+            <td>{{ doctor.specialization }}</td>
+            <td>{{ doctor.experience }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="3">Нет данных о врачах</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
